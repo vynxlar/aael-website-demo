@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services Overview | AAEL</title>
+<meta name="description" content="One-page AAEL services overview: six services, scope points, standards and contact details.">
+<link rel="icon" type="image/png" href="../logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Instrument+Sans:ital,wght@0,400..700;1,400..600&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#16181a;line-height:1.58;font-size:14px;background:#f2eee6}
+.bar{position:sticky;top:0;background:#0b0c0d;color:#f2eee6;padding:12px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;z-index:5;border-bottom:3px solid #e85a1c}
+.bar a{color:#ff7d43;text-decoration:none;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:500}
+.bar button{background:#e85a1c;border:0;color:#0b0c0d;font-weight:600;padding:9px 16px;border-radius:0;cursor:pointer;font-size:13px;font-family:inherit}
+.page{max-width:860px;margin:24px auto;background:#fbfaf7;padding:46px 52px;border:1px solid rgba(11,12,13,.12);border-top:4px solid #0b0c0d;box-shadow:0 18px 50px rgba(11,12,13,.09)}
+.head{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;border-bottom:1px solid rgba(11,12,13,.14);padding-bottom:18px;margin-bottom:26px}
+.head img{height:46px;width:auto}
+.head .who{text-align:right;font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.03em;line-height:1.7;color:#5f6367}
+.head .who b{color:#16181a}
+h1{font-family:"Bricolage Grotesque","Instrument Sans",sans-serif;font-size:34px;font-weight:800;margin:10px 0 8px;line-height:1.02;letter-spacing:-.03em}
+h2{font-family:"Bricolage Grotesque","Instrument Sans",sans-serif;font-size:21px;font-weight:700;margin:30px 0 12px;padding-bottom:7px;border-bottom:2px solid #16181a;letter-spacing:-.015em}
+h3{font-family:"Bricolage Grotesque","Instrument Sans",sans-serif;font-size:16px;font-weight:700;margin:18px 0 5px;letter-spacing:-.01em}
+p{margin:0 0 10px}
+.tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#b3400d;font-weight:500;border-left:8px solid #e85a1c;padding-left:8px;line-height:1.4}
+.sub{color:#5f6367;font-size:15px;line-height:1.55;margin-bottom:16px;max-width:66ch}
+ul{margin:0 0 10px;padding-left:0;list-style:none}
+li{position:relative;padding-left:16px;margin-bottom:5px;line-height:1.55}
+li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;background:#e85a1c}
+.glance{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 8px}
+.glance div{border:1px solid rgba(11,12,13,.14);border-top:3px solid #0b0c0d;background:#f2eee6;padding:12px 13px}
+.glance b{display:block;font-family:"Bricolage Grotesque","Instrument Sans",sans-serif;font-size:24px;font-weight:800;line-height:1.05;letter-spacing:-.03em}
+.glance span{display:block;margin-top:3px;font-family:"IBM Plex Mono",monospace;font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;color:#5f6367;line-height:1.5}
+.meta{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:12px;color:#5f6367;margin:4px 0 10px}
+.meta b{color:#16181a}
+.svc-block,.project,.testi{break-inside:avoid;margin-bottom:16px;padding-left:16px;border-left:2px solid #e85a1c}
+.svc-block h3,.project h3{margin-top:0}
+.svc-block p{font-size:13px}
+.svc-block .std{font-family:"IBM Plex Mono",monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#b3400d;margin:5px 0 0;line-height:1.6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}
+.contact{margin-top:30px;padding:18px 20px;background:#0b0c0d;color:#a7abaf;border-top:3px solid #e85a1c;font-size:12.5px;line-height:1.75}
+.contact b{color:#f2eee6}
+.contact a{color:#ff7d43;text-decoration:none}
+.foot{text-align:center;font-family:"IBM Plex Mono",monospace;font-size:9px;letter-spacing:.05em;color:#5f6367;margin-top:16px}
+.note{font-size:12px;color:#5f6367}
+@media(max-width:660px){.page{padding:24px 20px;margin:10px;border-top-width:3px}.two{grid-template-columns:1fr}.glance{grid-template-columns:1fr 1fr}.head{flex-direction:column}.head .who{text-align:left}h1{font-size:27px}}
+@media print{
+  @page{margin:14mm}
+  .bar{display:none}
+  body{background:#fff;font-size:10pt}
+  .page{max-width:none;margin:0;padding:0;box-shadow:none;border:0}
+  a{color:inherit;text-decoration:none}
+  .contact{background:#fff;color:#000;border-top:2px solid #000;padding:10px 0 0}
+  .contact b{color:#000}
+  .contact a{color:#000}
+  h2,h3{break-after:avoid}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <a href="../resources.html">← Back to resources</a>
+  <button type="button" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<div class="page">
+  <div class="head">
+    <img src="../logo.png" alt="Advanced Automation &amp; Engineering Ltd.">
+    <div class="who">
+      <b>Advanced Automation &amp; Engineering Ltd.</b><br>
+      House 1019, Avenue-10, DOHS, Mirpur-12, Dhaka-1216<br>
+      +88 01799 007711 · info@advanced.com.bd<br>
+      www.advanced.com.bd
+    </div>
+  </div>
+  <span class="tag">Services overview</span>
+  <h1>Engineering services, end to end.</h1>
+  <p class="sub">End-to-end engineering across Electrical, LPS, Transformers, Testing &amp; Reporting, Sales &amp; Supply, and Fire Safety — delivered with safety, compliance, and precision.</p>
+  <p>Advanced Automation &amp; Engineering Ltd. (AAEL) delivers turnkey projects from concept to commissioning. Every scope is engineered to national and international standards (BNBC, NFPA, BS/IEC, NETA &amp; ANSI), with rigorous documentation and inspector coordination to keep your project audit-ready.</p>
+  <div class="svc-block">
+    <h3>Design &amp; Consultancy</h3>
+    <p>Transforming ideas into practical, compliant and sustainable engineering designs — combining safety, efficiency and innovation for industrial and commercial projects across Bangladesh.</p>
+    <ul><li>Electrical design: SLD preparation, load schedule, cable sizing and substation layout.</li><li>Lightning and earthing: earthing networks, risk assessments and surge protection to IEC 62305 and BNBC.</li><li>Fire detection and safety: fire alarm, suppression and evacuation design to NFPA codes.</li><li>MEP coordination: integrated layouts with zero clash and optimal performance.</li></ul>
+    <p class="std">Standards: BNBC · NFPA · IEC · BS · NETA · ANSI</p>
+  </div>
+  <div class="svc-block">
+    <h3>Lightning Protection System (LPS)</h3>
+    <p>Risk assessment, design, supply, installation and certification of complete LPS — compliant with IEC 62305 and BNBC, safeguarding people, equipment and structures.</p>
+    <ul><li>IEC 62305 risk assessment and LPS class selection (I–IV).</li><li>Air terminals, down conductors, test links and earth electrodes.</li><li>Grid, mesh or ring earthing with bonding and soil treatment.</li><li>Type 1/2/3 surge protective devices at entrance, boards and point of use.</li></ul>
+    <p class="std">Standards: IEC 62305 (Parts 1–4) · BNBC · IEEE/BS (SPDs &amp; bonding) · local utility and fire service requirements</p>
+  </div>
+  <div class="svc-block">
+    <h3>Transformer &amp; Power Distribution</h3>
+    <p>Turnkey substations, distribution transformers, MDB/DB, PFI and busbar trunking — engineered, installed and commissioned with utility approvals and full compliance documentation.</p>
+    <ul><li>Substation design and layout (HT/LT), SLD and load schedule.</li><li>Transformer, RMU/LBS/VCB and HT/LT switchgear selection.</li><li>MDB/SMDB/DB, PFI, ATS/AMF, capacitor banks, metering and protection.</li><li>Busbar trunking (feeder/plug-in), cables, trays and routing.</li></ul>
+    <p class="std">Standards: BNBC · IEC / BS · IEEE · NETA / ANSI (testing) · DESCO / DPDC / REB</p>
+  </div>
+  <div class="svc-block">
+    <h3>Testing, Reporting &amp; Compliance</h3>
+    <p>Calibrated electrical testing, clear reporting and compliance packs for utilities, auditors and insurers — aligned to NETA/ANSI, IEC/BS and BNBC.</p>
+    <ul><li>Insulation resistance (IR) and polarization index, continuity, polarity and loop impedance.</li><li>RCD/ELCB trip times and current verification.</li><li>Earth resistance (3-point), soil resistivity (Wenner 4-point) and bonding checks.</li><li>Transformer TTR, winding resistance, contact resistance and injection tests.</li></ul>
+    <p class="std">Standards: NETA / ANSI · IEC / BS · IEEE · BNBC · OEM manuals</p>
+  </div>
+  <div class="svc-block">
+    <h3>Sales &amp; Supply</h3>
+    <p>Authorized supply of transformers, LV panels, SPDs, busbar trunking, breakers, cables and certified electrical materials — with documentation and after-sales support.</p>
+    <ul><li>Transformers (oil/dry), RMU, LBS/VCB panels, NGR and accessories.</li><li>MDB/SMDB/DB, ATS/AMF, PFI/capacitor banks, soft starters and VFD panels.</li><li>Feeder/plug-in busbar trunking, Cu/Al cables, terminations, glands and trays.</li><li>MCCB/ACB/MCB, contactors, relays, surge arresters and coordinated SPDs.</li></ul>
+    <p class="std">Standards: BNBC · IEC / BS · IEEE · NETA / ANSI · DESCO / DPDC / REB specifications · factory test reports and warranty support</p>
+  </div>
+  <div class="svc-block">
+    <h3>Fire Detection &amp; Safety Systems</h3>
+    <p>Addressable and conventional detection, alarm/notification and suppression systems — engineered, installed and maintained in line with NFPA and BNBC.</p>
+    <ul><li>Risk assessment, zoning and device selection.</li><li>Addressable/conventional panels, smoke/heat/beam detectors and manual call points.</li><li>Sounders, strobes, voice evacuation and visual indicators.</li><li>Clean agent, CO₂, water mist or sprinkler tie-ins with releasing panels.</li></ul>
+    <p class="std">Standards: NFPA 72 / 2001 · BNBC · IEC / BS · local fire service requirements</p>
+  </div>
+  <h2>Why choose AAEL</h2>
+  <div class="two">
+    <div><b>Compliance first</b> — BNBC, NFPA, BS/IEC, NETA &amp; ANSI driven documentation and audits.</div>
+    <div><b>Turnkey delivery</b> — Single partner from design to commissioning to maintenance.</div>
+    <div><b>Quality materials</b> — Approved brands with test certificates and warranty support.</div>
+    <div><b>Skilled team</b> — Experienced engineers, certified technicians &amp; safety officers.</div>
+    <div><b>Transparent reports</b> — Clear test sheets, photos and actionable remedial notes.</div>
+    <div><b>On-time, on-budget</b> — Structured project management with progress updates.</div>
+  </div>
+  <p class="note">Full details, service FAQs and the online quote form are on the Services page: www.advanced.com.bd/services.html</p>
+  <div class="contact">
+    <b>Advanced Automation &amp; Engineering Ltd. (AAEL)</b><br>
+    House 1019, Avenue-10, DOHS, Mirpur-12, Dhaka-1216<br>
+Phone: <a href="tel:+8801799007711">+88 01799 007711</a> &nbsp;·&nbsp; Email: <a href="mailto:info@advanced.com.bd">info@advanced.com.bd</a><br>
+WhatsApp: <a href="https://wa.me/8801799007711">wa.me/8801799007711</a> &nbsp;·&nbsp; Facebook: <a href="https://www.facebook.com/advanced.com.bd/">facebook.com/advanced.com.bd</a><br>
+Website: <a href="https://advanced.com.bd/">www.advanced.com.bd</a> &nbsp;·&nbsp; Hours: Sat–Thu 10:00–18:00, Friday closed
+  </div>
+  <p class="foot">Prepared from the company profile published on the original AAEL website (advanced.com.bd). Print or save this page as PDF from your browser.</p>
+</div>
+
+</body>
+</html>
